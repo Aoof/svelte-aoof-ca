@@ -1,0 +1,30 @@
+{
+  "en": {
+    "kind": "job",
+    "title": "Web Developer",
+    "location": "Sprite AI",
+    "start": "2026-12",
+    "end": "",
+    "expected": false,
+    "description": "Build Sprite AI's web apps, from the marketing site to the studio app, with ;[Next.js], ;[TypeScript] and ;[Supabase].",
+    "tracks": [
+      "web",
+      "software"
+    ],
+    "link": "https://www.sprite-ai.art"
+  },
+  "fr": {
+    "kind": "job",
+    "title": "Développeur Web",
+    "location": "Sprite AI",
+    "start": "2026-12",
+    "end": "",
+    "expected": false,
+    "description": "Je construis les applications web de Sprite AI, du site vitrine à l'application studio, avec ;[Next.js], ;[TypeScript] et ;[Supabase].",
+    "tracks": [
+      "web",
+      "software"
+    ],
+    "link": "https://www.sprite-ai.art"
+  }
+}

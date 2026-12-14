@@ -1,0 +1,72 @@
+{
+  "en": {
+    "name": "FoodyTrack",
+    "slug": "foodytrack",
+    "summary": "A private, offline iPhone nutrition tracker that recognizes dishes from a photo, poutine included. Built in five weeks with a team of three.",
+    "description": "",
+    "story": {
+      "problem": "In our iOS development class at Collège LaSalle, we could build any app we wanted. We picked a nutrition tracker that keeps your data on your phone and still works without internet.",
+      "did": "FoodyTrack tracks calories, protein, carbs and fat. It recognizes 56 dishes from a photo with a Core ML model that runs on the phone, so photos never leave it. We trained the model with a separate Mac app we built. It also scans barcodes and receipts, searches 17,482 foods offline in English and French, and suggests recipes from what's in your pantry. There's no account, no server and no third-party code.",
+      "with": "I built it with Thi Vy Nguyen and Jorge Hernandez, and made 113 of the 199 commits.",
+      "result": "The model gets the right dish first 77.9% of the time and in its top 3 95.2% of the time. When it isn't sure, it says so. Calories show as a range unless they're exact."
+    },
+    "image": "/media/foodytrack.jpg",
+    "links": [
+      {
+        "label": "Read the LinkedIn post",
+        "url": "https://www.linkedin.com/posts/aoof_ondeviceai-iosdevelopment-swift-ugcPost-7538288387909246976-3I6D/"
+      }
+    ],
+    "stack": [
+      "Swift",
+      "UIKit",
+      "SwiftUI",
+      "SwiftData",
+      "Core ML",
+      "Vision"
+    ],
+    "tracks": [
+      "software"
+    ],
+    "start": "2026-11",
+    "end": "2026-12",
+    "when": "",
+    "role": "Lead contributor",
+    "team": "Team of 3, with Thi Vy Nguyen and Jorge Hernandez"
+  },
+  "fr": {
+    "name": "FoodyTrack",
+    "slug": "foodytrack",
+    "summary": "Une application iPhone de suivi nutritionnel privée et hors ligne qui reconnaît les plats en photo, poutine comprise. Construite en cinq semaines en équipe de trois.",
+    "description": "",
+    "story": {
+      "problem": "Dans notre cours de développement iOS au Collège LaSalle, nous pouvions créer l'application de notre choix. Nous avons choisi un suivi nutritionnel qui garde les données sur le téléphone et fonctionne sans Internet.",
+      "did": "FoodyTrack suit les calories, les protéines, les glucides et les lipides. Elle reconnaît 56 plats en photo grâce à un modèle Core ML qui tourne sur le téléphone, alors les photos ne le quittent jamais. Nous avons entraîné le modèle avec une application Mac que nous avons construite. Elle lit aussi les codes-barres et les reçus, cherche parmi 17 482 aliments hors ligne en français et en anglais, et suggère des recettes selon le garde-manger. Pas de compte, pas de serveur et aucun code tiers.",
+      "with": "Je l'ai construite avec Thi Vy Nguyen et Jorge Hernandez, et j'ai fait 113 des 199 commits.",
+      "result": "Le modèle trouve le bon plat en premier choix 77,9 % du temps et dans ses 3 premiers choix 95,2 % du temps. Quand il n'est pas sûr, il le dit. Les calories s'affichent en fourchette sauf si elles sont exactes."
+    },
+    "image": "/media/foodytrack.jpg",
+    "links": [
+      {
+        "label": "Lire la publication LinkedIn",
+        "url": "https://www.linkedin.com/posts/aoof_ondeviceai-iosdevelopment-swift-ugcPost-7538288387909246976-3I6D/"
+      }
+    ],
+    "stack": [
+      "Swift",
+      "UIKit",
+      "SwiftUI",
+      "SwiftData",
+      "Core ML",
+      "Vision"
+    ],
+    "tracks": [
+      "software"
+    ],
+    "start": "2026-11",
+    "end": "2026-12",
+    "when": "",
+    "role": "Contributeur principal",
+    "team": "Équipe de 3, avec Thi Vy Nguyen et Jorge Hernandez"
+  }
+}
